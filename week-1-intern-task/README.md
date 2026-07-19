@@ -205,22 +205,20 @@ Prevent duplicate products from being added.
 Choose one strategy:
 
 * Ignore duplicates
-* Increase quantity
+* Increase quantity 
 * Merge items
 
 ---
 
 ### Task 11
 
-Replace unstable list keys.
-
-Currently the list uses the array index.
-
-Use a stable unique identifier instead.
+  Replace unstable list keys.
+  Currently the list uses the array index.
+  Use a stable unique identifier instead.
 
 ---
 
-### Task 11b — "Remove" deletes every copy
+### Task 11b— "Remove" deletes every copy
 
 Add a duplicate of the same product to the cart, then click **Remove** on one of them.
 
